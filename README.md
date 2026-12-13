@@ -1,5 +1,8 @@
 # VLC Première for Android
 
+![VLC Premiere · Project House](assets/project-house-hero.svg)
+
+
 VLC Premiere is a native Android redesign of VLC's phone interface, built over the retained VLC 3.7.1 media engine. It brings a focused video and audio library, artwork, playback controls, and the familiar VLC media support into a phone-first experience.
 
 [Download the packaged release](https://github.com/benclawbot/VLC-Premiere/releases/tag/premiere-2026.10.11) · [ARM64 APK](https://github.com/benclawbot/VLC-Premiere/releases/download/premiere-2026.10.11/VLC-Premiere-arm64.apk) · [Universal APK](https://github.com/benclawbot/VLC-Premiere/releases/download/premiere-2026.10.11/VLC-Premiere-Universal.apk)
