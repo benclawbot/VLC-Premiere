@@ -67,7 +67,7 @@ jobs:
           java -cp /tmp/vlc-premiere-tests org.videolan.vlc.premiere.LibraryPositionTest
           java -cp /tmp/vlc-premiere-tests org.videolan.vlc.premiere.LaunchScanGateTest
           java -cp /tmp/vlc-premiere-tests org.videolan.vlc.premiere.ArtworkStorageTest
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
         with:
           packages: 'platforms;android-30'
       - name: Download verified AndroidX RecyclerView compile API
